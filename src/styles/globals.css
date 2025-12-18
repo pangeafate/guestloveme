@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Colors */
+    --main: #ffffff;
+    --main-foreground: #000000;
+    --secondary-background: #f5f5f5;
+    --border: #000000;
+
+    /* Spacing */
+    --container-width: 1400px;
+
+    /* Shadow Variables */
+    --boxShadowX: 8px;
+    --boxShadowY: 8px;
+  }
+
+  .dark {
+    --main: #000000;
+    --main-foreground: #ffffff;
+    --secondary-background: #1a1a1a;
+    --border: #ffffff;
+  }
+
+  /* Typography Base */
+  body {
+    @apply font-base text-base text-main-foreground bg-main;
+  }
+
+  /* Headings */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold;
+  }
+}
+
+/* Utility Classes */
+@layer utilities {
+  .w-container {
+    width: 100%;
+    max-width: var(--container-width);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}

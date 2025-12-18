@@ -1,0 +1,485 @@
+{
+  "evaluations": [
+    {
+      "hotelId": "grand-palace-hotel",
+      "categoryId": "conference-hotel",
+      "overallScore": 72,
+      "assessments": [
+        {
+          "criterionId": "conf-001",
+          "level": "great",
+          "score": 92,
+          "summary": "Hotel has 8 conference rooms ranging from 20-500 capacity with modern AV equipment and flexible seating arrangements.",
+          "evidence": [
+            {
+              "source": "Hotel Website - Meeting Spaces",
+              "url": "https://grandpalacehotel.com/meetings",
+              "excerpt": "8 versatile conference rooms from intimate boardrooms (20 people) to grand ballroom (500 people). All equipped with state-of-the-art AV technology.",
+              "relevance": 0.95,
+              "date": "2025-11-15"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "The conference facilities are outstanding. We hosted our annual conference here with 300 attendees and the ballroom was perfect. The breakout rooms were well-equipped.",
+              "relevance": 0.88,
+              "date": "2025-10-22"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "Excellent meeting spaces with professional setup. The AV equipment worked flawlessly during our 3-day conference.",
+              "relevance": 0.82,
+              "date": "2025-09-30"
+            }
+          ],
+          "synthesis": "Grand Palace Hotel excels in conference room facilities with 8 well-equipped spaces. Multiple verified sources confirm the quality and variety of meeting spaces, modern AV technology, and capacity to handle events from 20 to 500 attendees."
+        },
+        {
+          "criterionId": "conf-002",
+          "level": "ok",
+          "score": 68,
+          "summary": "WiFi is available throughout the property but several reviews mention occasional connectivity issues during peak usage.",
+          "evidence": [
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "WiFi worked fine in the morning sessions, but we had some connectivity drops in the afternoon when all 200 attendees were online simultaneously.",
+              "relevance": 0.90,
+              "date": "2025-10-18"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "Internet is decent but not amazing. Good enough for emails but struggled a bit during our live webcast.",
+              "relevance": 0.85,
+              "date": "2025-09-15"
+            },
+            {
+              "source": "Hotel Response on TripAdvisor",
+              "excerpt": "Thank you for your feedback. We're upgrading our WiFi infrastructure to support larger conferences with bandwidth-intensive needs.",
+              "relevance": 0.78,
+              "date": "2025-10-20"
+            }
+          ],
+          "synthesis": "WiFi is functional but shows signs of strain under heavy usage. While basic connectivity is reliable, the infrastructure appears to struggle with 100+ simultaneous connections. Hotel management has acknowledged this and is planning upgrades."
+        },
+        {
+          "criterionId": "conf-003",
+          "level": "great",
+          "score": 88,
+          "summary": "Comprehensive on-site catering with diverse menu options, dietary accommodation, and professional service.",
+          "evidence": [
+            {
+              "source": "Hotel Website - Catering Menu",
+              "url": "https://grandpalacehotel.com/catering",
+              "excerpt": "Full-service catering for all events. Customizable menus, vegetarian/vegan/gluten-free options. Coffee break packages and multi-course dinners available.",
+              "relevance": 0.92,
+              "date": "2025-11-10"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "The catering team was amazing! They accommodated all dietary restrictions (we had vegans, gluten-free, and nut allergies) without any issues. Food quality was excellent.",
+              "relevance": 0.90,
+              "date": "2025-10-05"
+            },
+            {
+              "source": "Event Planner Review - Cvent",
+              "excerpt": "Worked with their catering manager for a 3-day conference. Very responsive, great menu variety, and the coffee breaks were beautifully presented.",
+              "relevance": 0.88,
+              "date": "2025-08-22"
+            }
+          ],
+          "synthesis": "Grand Palace Hotel demonstrates strong catering capabilities with comprehensive menu options, dietary flexibility, and positive feedback from event planners and attendees. The catering service is well-integrated with event planning."
+        },
+        {
+          "criterionId": "conf-004",
+          "level": "great",
+          "score": 90,
+          "summary": "Dedicated event planning team with experienced coordinators who provide comprehensive support from planning through execution.",
+          "evidence": [
+            {
+              "source": "Hotel Website - Event Services",
+              "url": "https://grandpalacehotel.com/event-services",
+              "excerpt": "Our professional event planning team includes dedicated coordinators for conferences, meetings, and special events. Full support from initial planning to post-event followup.",
+              "relevance": 0.94,
+              "date": "2025-11-12"
+            },
+            {
+              "source": "Event Planner Review",
+              "excerpt": "Sarah, our event coordinator, was incredible. She helped with everything from AV setup to coordinating with our external vendors. Made our job so much easier.",
+              "relevance": 0.92,
+              "date": "2025-09-28"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "The event staff here are true professionals. They anticipated our needs before we even asked and the day-of coordination was flawless.",
+              "relevance": 0.87,
+              "date": "2025-10-14"
+            }
+          ],
+          "synthesis": "The hotel's event planning team receives consistently excellent reviews. Multiple sources confirm professional, proactive support throughout the event lifecycle, making this a clear strength for the property."
+        },
+        {
+          "criterionId": "conf-005",
+          "level": "great",
+          "score": 85,
+          "summary": "Comprehensive in-house AV equipment including projectors, screens, microphones, and technical support staff.",
+          "evidence": [
+            {
+              "source": "Hotel Website - AV Services",
+              "url": "https://grandpalacehotel.com/av-equipment",
+              "excerpt": "Complete AV rental inventory: HD projectors, screens, wireless microphones, sound systems, podiums, and on-site technical support staff.",
+              "relevance": 0.93,
+              "date": "2025-11-08"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "The AV equipment was professional-grade and the tech support team was on-site throughout our conference. Everything worked perfectly.",
+              "relevance": 0.89,
+              "date": "2025-10-01"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "Great selection of AV equipment. The technician helped us set up our custom presentation system without any issues.",
+              "relevance": 0.84,
+              "date": "2025-09-12"
+            }
+          ],
+          "synthesis": "Grand Palace Hotel provides comprehensive AV equipment with professional technical support. Reviews consistently praise the quality of equipment and the helpfulness of technical staff during events."
+        },
+        {
+          "criterionId": "conf-006",
+          "level": "ok",
+          "score": 70,
+          "summary": "On-site parking for approximately 120 vehicles, though can fill up during large events. Valet service available.",
+          "evidence": [
+            {
+              "source": "Hotel Website - Parking Info",
+              "url": "https://grandpalacehotel.com/parking",
+              "excerpt": "On-site parking garage with 120 spaces. Self-park $25/day, valet $35/day. Accessible parking available on first level.",
+              "relevance": 0.91,
+              "date": "2025-11-05"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "Parking filled up quickly during our 200-person conference. Some attendees had to park at a nearby garage 2 blocks away.",
+              "relevance": 0.87,
+              "date": "2025-10-11"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "Valet service was convenient and professional. Parking is a bit pricey but that's typical for downtown.",
+              "relevance": 0.73,
+              "date": "2025-09-25"
+            }
+          ],
+          "synthesis": "Parking is available but capacity can be a constraint for larger conferences. The 120-space garage is adequate for most events, but large conferences may require overflow parking arrangements. Valet service adds convenience."
+        },
+        {
+          "criterionId": "conf-007",
+          "level": "great",
+          "score": 86,
+          "summary": "Five breakout rooms available for workshops and small group sessions, ranging from 15-40 person capacity.",
+          "evidence": [
+            {
+              "source": "Hotel Website - Meeting Spaces",
+              "url": "https://grandpalacehotel.com/meetings",
+              "excerpt": "5 breakout rooms perfect for workshops, training sessions, and small group meetings. Capacities from 15-40 people with flexible furniture arrangements.",
+              "relevance": 0.94,
+              "date": "2025-11-15"
+            },
+            {
+              "source": "Event Planner Review",
+              "excerpt": "The breakout rooms were ideal for our multi-track conference. We ran 3 simultaneous workshops without any space issues.",
+              "relevance": 0.90,
+              "date": "2025-09-18"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "Breakout sessions worked great in the smaller rooms. Good soundproofing between rooms so no cross-talk between sessions.",
+              "relevance": 0.85,
+              "date": "2025-10-08"
+            }
+          ],
+          "synthesis": "Grand Palace Hotel provides excellent breakout room facilities with appropriate capacity range and good soundproofing. Event planners consistently report successful multi-track conferences using these spaces."
+        },
+        {
+          "criterionId": "conf-008",
+          "level": "ok",
+          "score": 72,
+          "summary": "Hotel has 180 guest rooms available for group blocks with competitive rates, though advance booking recommended for large groups.",
+          "evidence": [
+            {
+              "source": "Hotel Website - Group Rates",
+              "url": "https://grandpalacehotel.com/groups",
+              "excerpt": "180 guest rooms available for conference groups. Special group rates for blocks of 20+ rooms. Contact sales team for custom pricing.",
+              "relevance": 0.92,
+              "date": "2025-11-01"
+            },
+            {
+              "source": "Event Planner Review",
+              "excerpt": "We needed 150 rooms for our 3-day conference. Had to book 8 months in advance to secure the block, but rates were competitive.",
+              "relevance": 0.88,
+              "date": "2025-08-15"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "Conference rate was reasonable at $189/night. Rooms are well-maintained and comfortable for business travelers.",
+              "relevance": 0.80,
+              "date": "2025-09-20"
+            }
+          ],
+          "synthesis": "Guest room capacity is adequate for most conferences (180 rooms), but large multi-day events require advance planning. Pricing is competitive and rooms meet business traveler standards. Early booking essential for large blocks."
+        },
+        {
+          "criterionId": "conf-009",
+          "level": "needs_improvement",
+          "score": 45,
+          "summary": "Limited business center with basic printing/copying available during business hours only, not 24/7.",
+          "evidence": [
+            {
+              "source": "Hotel Website",
+              "excerpt": "Business center available 7am-7pm weekdays with printing, copying, and scanning services.",
+              "relevance": 0.85,
+              "date": "2025-11-01"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "Needed to print materials at 9pm for next day's session but business center was closed. Had to go to FedEx down the street.",
+              "relevance": 0.92,
+              "date": "2025-10-15"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "Business center is pretty basic and the hours are limited. Wished it was 24/7 for conference guests.",
+              "relevance": 0.88,
+              "date": "2025-09-08"
+            }
+          ],
+          "synthesis": "Business center does not meet the 24/7 availability criterion. Limited hours (7am-7pm) create inconvenience for conference attendees who need last-minute materials. This is a gap compared to expectations for conference hotels."
+        },
+        {
+          "criterionId": "conf-010",
+          "level": "needs_improvement",
+          "score": 50,
+          "summary": "Limited exhibit space available; main ballroom can accommodate small vendor setups but not full trade show configurations.",
+          "evidence": [
+            {
+              "source": "Hotel Website",
+              "excerpt": "The Grand Ballroom can be configured for small product displays and vendor booths during conferences.",
+              "relevance": 0.80,
+              "date": "2025-11-10"
+            },
+            {
+              "source": "Event Planner Review",
+              "excerpt": "We wanted to have 15 vendor booths but the space was tight. Had to reduce to 8 booths and make them smaller than ideal.",
+              "relevance": 0.90,
+              "date": "2025-09-05"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "The vendor area felt cramped. Not really set up for a true trade show format.",
+              "relevance": 0.85,
+              "date": "2025-08-28"
+            }
+          ],
+          "synthesis": "While some exhibit space exists, it's not optimized for trade shows or large vendor displays. The hotel can handle small product demonstrations but lacks dedicated exhibit hall space for comprehensive trade show setups."
+        },
+        {
+          "criterionId": "conf-011",
+          "level": "no_evidence",
+          "score": 20,
+          "summary": "No information found about loading dock access or freight elevator for event setup/teardown.",
+          "evidence": [
+            {
+              "source": "Hotel Website Search",
+              "excerpt": "No mention of loading dock or freight elevator in facilities descriptions.",
+              "relevance": 0.70,
+              "date": "2025-11-18"
+            },
+            {
+              "source": "Event Planner Review",
+              "excerpt": "Setup for our event was challenging. We had to bring equipment through the main lobby since there wasn't a dedicated loading area.",
+              "relevance": 0.88,
+              "date": "2025-09-12"
+            }
+          ],
+          "synthesis": "Limited evidence suggests the hotel lacks proper loading dock facilities. Event planners report challenges with setup/teardown logistics, indicating this is likely not available or well-publicized."
+        },
+        {
+          "criterionId": "conf-012",
+          "level": "needs_improvement",
+          "score": 55,
+          "summary": "Basic livestreaming capability exists but lacks professional hybrid event infrastructure.",
+          "evidence": [
+            {
+              "source": "Hotel Response to Inquiry",
+              "excerpt": "We can accommodate livestreaming with external vendor partnerships. Our in-house AV team can provide internet connection and basic camera setup.",
+              "relevance": 0.82,
+              "date": "2025-10-25"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "We brought our own livestream equipment. Hotel was accommodating but they don't have professional hybrid event setup built-in.",
+              "relevance": 0.90,
+              "date": "2025-09-22"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "WiFi bandwidth struggled a bit during our livestream. Not really designed for professional hybrid events yet.",
+              "relevance": 0.87,
+              "date": "2025-08-30"
+            }
+          ],
+          "synthesis": "The hotel supports hybrid events through vendor partnerships but lacks comprehensive built-in infrastructure. Clients must bring their own equipment or hire external vendors. WiFi capacity for streaming is also a concern."
+        },
+        {
+          "criterionId": "conf-013",
+          "level": "no_evidence",
+          "score": 15,
+          "summary": "No information found regarding support for event apps, digital signage, or attendee engagement technology.",
+          "evidence": [
+            {
+              "source": "Hotel Website Search",
+              "excerpt": "No mention of event technology, mobile apps, or digital signage in service offerings.",
+              "relevance": 0.75,
+              "date": "2025-11-18"
+            },
+            {
+              "source": "Event Planner Forums",
+              "excerpt": "Grand Palace is traditional in their event tech approach. If you want an event app or digital signage, you'll need to bring your own vendors.",
+              "relevance": 0.80,
+              "date": "2025-10-01"
+            }
+          ],
+          "synthesis": "No evidence of in-house event technology support. The hotel appears to focus on traditional event services without modern engagement technology. This is an emerging gap as event tech becomes more standard."
+        },
+        {
+          "criterionId": "conf-014",
+          "level": "ok",
+          "score": 65,
+          "summary": "Airport shuttle available on request but not regular scheduled service. Local transportation can be arranged through concierge.",
+          "evidence": [
+            {
+              "source": "Hotel Website - Transportation",
+              "url": "https://grandpalacehotel.com/getting-here",
+              "excerpt": "Airport shuttle available for groups with advance notice. Concierge can arrange taxi/rideshare services. Located 2 blocks from metro station.",
+              "relevance": 0.88,
+              "date": "2025-11-05"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "They arranged an airport shuttle for our group of 25. Worked well but had to book it 2 weeks in advance.",
+              "relevance": 0.85,
+              "date": "2025-09-30"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "No regular airport shuttle which was disappointing. Had to Uber to/from airport. But location is walkable to restaurants.",
+              "relevance": 0.82,
+              "date": "2025-10-12"
+            }
+          ],
+          "synthesis": "Transportation services are available but require advance coordination. No regular airport shuttle creates some inconvenience, though the metro access and rideshare options provide alternatives. Best for groups who can plan ahead."
+        },
+        {
+          "criterionId": "conf-015",
+          "level": "needs_improvement",
+          "score": 48,
+          "summary": "Small fitness center with basic equipment, limited hours (6am-10pm), and can feel crowded during conferences.",
+          "evidence": [
+            {
+              "source": "Hotel Website - Amenities",
+              "url": "https://grandpalacehotel.com/amenities",
+              "excerpt": "Fitness center open 6am-10pm daily. Equipped with cardio machines, free weights, and yoga mats.",
+              "relevance": 0.84,
+              "date": "2025-11-01"
+            },
+            {
+              "source": "TripAdvisor Review",
+              "excerpt": "Gym is pretty small. During the conference it was packed in the mornings. Had to wait for equipment.",
+              "relevance": 0.90,
+              "date": "2025-10-18"
+            },
+            {
+              "source": "Google Reviews",
+              "excerpt": "Fitness center is adequate but nothing special. Wish the hours were 24/7 for early risers.",
+              "relevance": 0.78,
+              "date": "2025-09-15"
+            },
+            {
+              "source": "Hotel Guest Review",
+              "excerpt": "The gym needs to be larger for a hotel this size. Only 4 cardio machines and they were all taken at 7am.",
+              "relevance": 0.87,
+              "date": "2025-08-22"
+            }
+          ],
+          "synthesis": "The fitness center exists but is undersized for the hotel's capacity, especially during conferences. Limited hours and equipment create bottlenecks during peak times. This falls short of expectations for business travelers."
+        }
+      ],
+      "quickWins": [
+        {
+          "criterionId": "conf-009",
+          "title": "Extend Business Center Hours to 24/7",
+          "action": "Install self-service kiosk or provide keycard access to business center for extended hours. Enable printing from guest rooms.",
+          "impact": "high",
+          "effort": "low",
+          "timeline": "2-4 weeks",
+          "reasoning": "Multiple reviews cite inconvenience of limited business center hours. This is a common pain point that can be solved with minimal infrastructure investment. Self-service kiosks are widely available and can be implemented quickly."
+        },
+        {
+          "criterionId": "conf-014",
+          "title": "Launch Regular Airport Shuttle Service",
+          "action": "Establish scheduled airport shuttle service (3-4 times daily) for hotel guests. Promote partnership with airport rideshare zone.",
+          "impact": "high",
+          "effort": "low",
+          "timeline": "1-2 months",
+          "reasoning": "Reviews show frustration with lack of airport transportation. A scheduled shuttle (even limited frequency) would differentiate the hotel and is relatively low-cost. Alternative: negotiate corporate rates with rideshare services for seamless booking."
+        },
+        {
+          "criterionId": "conf-015",
+          "title": "Expand Fitness Center Hours and Add Equipment",
+          "action": "Extend fitness center to 24/7 access with keycard entry. Add 2-3 additional cardio machines to reduce morning bottleneck.",
+          "impact": "medium",
+          "effort": "low",
+          "timeline": "4-6 weeks",
+          "reasoning": "Conference attendees expect 24/7 fitness access and current capacity is insufficient. Adding equipment is straightforward and extended hours via keycard access requires minimal operational change. This addresses a frequent complaint."
+        }
+      ],
+      "longTermPlan": [
+        {
+          "criterionId": "conf-002",
+          "title": "Upgrade WiFi Infrastructure for Enterprise Scale",
+          "action": "Deploy enterprise-grade WiFi system with dedicated bandwidth for conference spaces. Ensure 500+ concurrent connections without degradation. Implement network monitoring.",
+          "impact": "high",
+          "effort": "high",
+          "timeline": "6-9 months",
+          "reasoning": "WiFi is critical infrastructure for conference hotels and current system shows strain. Reviews indicate this is affecting conference quality. Investment in enterprise WiFi is essential for maintaining conference business and justifies the cost/effort through competitive positioning."
+        },
+        {
+          "criterionId": "conf-012",
+          "title": "Build Professional Hybrid Event Capabilities",
+          "action": "Install permanent hybrid event infrastructure in main ballroom: multiple HD cameras, professional audio, encoding equipment, and dedicated streaming bandwidth. Train AV team on hybrid event production.",
+          "impact": "high",
+          "effort": "high",
+          "timeline": "8-12 months",
+          "reasoning": "Hybrid events are becoming standard post-pandemic. Current setup requires external vendors which adds complexity and cost for clients. Building in-house capability will be a significant differentiator and revenue stream. Requires capital investment but positions hotel for future of events."
+        },
+        {
+          "criterionId": "conf-010",
+          "title": "Create Dedicated Exhibit Hall Space",
+          "action": "Repurpose or expand ground floor space to create dedicated exhibit hall (5,000-7,000 sq ft) with loading dock access, high ceilings, and flexible booth configurations.",
+          "impact": "high",
+          "effort": "high",
+          "timeline": "12-18 months",
+          "reasoning": "Inability to accommodate trade shows and exhibitions limits the hotel's conference market reach. Creating proper exhibit space would open new revenue opportunities. This is a major construction project but fills a clear market gap. Consider phased approach or partnership with adjacent property."
+        }
+      ]
+    }
+  ],
+  "default": {
+    "hotelId": "default-hotel",
+    "categoryId": "full-service-hotel",
+    "overallScore": 65,
+    "assessments": [],
+    "quickWins": [],
+    "longTermPlan": []
+  }
+}

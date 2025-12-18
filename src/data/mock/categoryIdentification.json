@@ -1,0 +1,97 @@
+{
+  "searches": [
+    {
+      "hotelId": "grand-palace-hotel-ny",
+      "hotelName": "Grand Palace Hotel",
+      "identifiedCategory": {
+        "id": "conference-hotel",
+        "name": "Conference Hotel",
+        "description": "Hotels specializing in business events, conferences, and meetings with dedicated facilities and services",
+        "confidence": 0.92
+      },
+  "evidence": [
+    {
+      "source": "TripAdvisor",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d123456-Reviews-Grand_Palace_Hotel",
+      "excerpt": "Perfect venue for our annual conference. The 15 meeting rooms were well-equipped and the event planning team was exceptional.",
+      "relevance": 0.95,
+      "date": "2024-12-15"
+    },
+    {
+      "source": "Hotel Website",
+      "url": "https://www.grandpalacehotel.com/meetings",
+      "excerpt": "State-of-the-art conference facilities spanning 50,000 sq ft with dedicated event planning team and AV services.",
+      "relevance": 0.98,
+      "date": "2024-12-10"
+    },
+    {
+      "source": "Google Reviews",
+      "url": "https://www.google.com/maps/example",
+      "excerpt": "Hosted our tech conference here. Great facilities, reliable WiFi, and flexible meeting spaces for 20-500 attendees.",
+      "relevance": 0.89,
+      "date": "2024-10-20"
+    },
+    {
+      "source": "Industry Article",
+      "url": "https://www.meetingsnet.com/example",
+      "excerpt": "Recognized as one of the top conference hotels in New York, known for seamless event execution and comprehensive business amenities.",
+      "relevance": 0.87,
+      "date": "2024-09-12"
+    }
+  ],
+  "alternativeCategories": [
+    {
+      "id": "business-hotel",
+      "name": "Business Hotel",
+      "confidence": 0.76,
+      "reason": "Strong business traveler focus, but conference facilities are the dominant feature"
+    },
+    {
+      "id": "upscale-hotel",
+      "name": "Upscale Hotel",
+      "confidence": 0.68,
+      "reason": "Luxury amenities present, but not the primary positioning online"
+    }
+  ],
+  "metadata": {
+    "analysisDate": "2024-12-18T15:00:00Z",
+    "sourcesAnalyzed": 47,
+    "confidenceThreshold": 0.85,
+    "reasoning": "Based on analysis of website content (35%), guest reviews (40%), and third-party descriptions (25%), the hotel's online presence strongly emphasizes conference and meeting facilities."
+  }
+    }
+  ],
+  "default": {
+    "hotelId": "unknown",
+    "hotelName": "Unknown Hotel",
+    "identifiedCategory": {
+      "id": "full-service-hotel",
+      "name": "Full-Service Hotel",
+      "description": "Hotels offering comprehensive amenities and services for various guest types",
+      "confidence": 0.72
+    },
+    "evidence": [
+      {
+        "source": "Hotel Website",
+        "url": "#",
+        "excerpt": "We provide comprehensive hotel services including dining, fitness center, and business facilities.",
+        "relevance": 0.80,
+        "date": "2024-12-01"
+      },
+      {
+        "source": "TripAdvisor",
+        "url": "#",
+        "excerpt": "Good all-around hotel with various amenities. Suitable for business and leisure travelers.",
+        "relevance": 0.75,
+        "date": "2024-11-20"
+      }
+    ],
+    "alternativeCategories": [],
+    "metadata": {
+      "analysisDate": "2024-12-18T15:00:00Z",
+      "sourcesAnalyzed": 12,
+      "confidenceThreshold": 0.85,
+      "reasoning": "Limited distinctive features found. Category assignment based on general amenities."
+    }
+  }
+}

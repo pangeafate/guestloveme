@@ -1,0 +1,216 @@
+{
+  "categories": [
+    {
+      "categoryId": "conference-hotel",
+      "categoryName": "Conference Hotel",
+      "criteria": [
+        {
+          "id": "conf-001",
+          "name": "Large Conference Rooms",
+          "description": "Availability of multiple conference spaces (5-10 rooms) with varying capacities (20-500 attendees), equipped with modern AV technology and flexible layouts.",
+          "importance": "high",
+          "importanceScore": 9,
+          "category": "facilities",
+          "icon": "📍",
+          "reasoning": "Essential for conference hotels - guests expect multiple room options"
+        },
+        {
+          "id": "conf-002",
+          "name": "High-Speed WiFi",
+          "description": "Enterprise-grade wireless internet throughout the property, capable of supporting 100+ simultaneous connections without degradation.",
+          "importance": "high",
+          "importanceScore": 10,
+          "category": "technology",
+          "icon": "💻",
+          "reasoning": "Critical for business events - slow WiFi is a deal-breaker"
+        },
+        {
+          "id": "conf-003",
+          "name": "On-Site Catering Services",
+          "description": "Full-service catering for breakfast, lunch, coffee breaks, and evening receptions with menu flexibility for dietary restrictions.",
+          "importance": "high",
+          "importanceScore": 8,
+          "category": "services",
+          "icon": "🍽️",
+          "reasoning": "Planners prefer venues with comprehensive catering to reduce vendor coordination"
+        },
+        {
+          "id": "conf-004",
+          "name": "Dedicated Event Planning Team",
+          "description": "Professional event coordinators available to assist with planning, setup, and day-of execution.",
+          "importance": "medium",
+          "importanceScore": 7,
+          "category": "services",
+          "icon": "👔",
+          "reasoning": "Valuable but can be substituted with client's own planners"
+        },
+        {
+          "id": "conf-005",
+          "name": "AV Equipment Rental",
+          "description": "In-house audio-visual equipment including projectors, screens, microphones, sound systems, and technical support staff.",
+          "importance": "high",
+          "importanceScore": 9,
+          "category": "technology",
+          "icon": "🎥",
+          "reasoning": "Essential for professional presentations and conferences"
+        },
+        {
+          "id": "conf-006",
+          "name": "Ample Parking",
+          "description": "On-site or adjacent parking for 100+ vehicles, including accessible spaces and potential for valet service.",
+          "importance": "medium",
+          "importanceScore": 6,
+          "category": "facilities",
+          "icon": "🅿️",
+          "reasoning": "Important but not critical - attendees may use rideshare/public transit"
+        },
+        {
+          "id": "conf-007",
+          "name": "Breakout Rooms",
+          "description": "Smaller meeting spaces (3-5 rooms) for workshops, training sessions, or private discussions during conferences.",
+          "importance": "medium",
+          "importanceScore": 7,
+          "category": "facilities",
+          "icon": "🚪",
+          "reasoning": "Useful for multi-track conferences but not always required"
+        },
+        {
+          "id": "conf-008",
+          "name": "Guest Room Block Availability",
+          "description": "Capacity to accommodate 50-200 overnight guests with competitive group rates.",
+          "importance": "medium",
+          "importanceScore": 7,
+          "category": "accommodations",
+          "icon": "🛏️",
+          "reasoning": "Important for multi-day events but not all conferences need lodging"
+        },
+        {
+          "id": "conf-009",
+          "name": "Business Center Services",
+          "description": "Printing, copying, scanning, and administrative support available 24/7.",
+          "importance": "low",
+          "importanceScore": 4,
+          "category": "services",
+          "icon": "🖨️",
+          "reasoning": "Nice to have but most attendees bring their own devices"
+        },
+        {
+          "id": "conf-010",
+          "name": "Exhibit Hall Space",
+          "description": "Large open area suitable for vendor booths, product displays, or trade show setups.",
+          "importance": "medium",
+          "importanceScore": 6,
+          "category": "facilities",
+          "icon": "🏢",
+          "reasoning": "Required for trade shows but not all conferences"
+        },
+        {
+          "id": "conf-011",
+          "name": "Loading Dock Access",
+          "description": "Freight elevator and loading area for easy setup and teardown of large events.",
+          "importance": "low",
+          "importanceScore": 5,
+          "category": "facilities",
+          "icon": "🚛",
+          "reasoning": "Only needed for large exhibits or trade shows"
+        },
+        {
+          "id": "conf-012",
+          "name": "Hybrid Event Capabilities",
+          "description": "Professional livestreaming setup with cameras, encoding equipment, and stable internet for virtual attendees.",
+          "importance": "medium",
+          "importanceScore": 7,
+          "category": "technology",
+          "icon": "📡",
+          "reasoning": "Growing importance post-pandemic but not universal yet"
+        },
+        {
+          "id": "conf-013",
+          "name": "Mobile App/Event Tech Support",
+          "description": "Support for event apps, digital signage, and attendee engagement technology.",
+          "importance": "low",
+          "importanceScore": 4,
+          "category": "technology",
+          "icon": "📱",
+          "reasoning": "Nice enhancement but not expected by default"
+        },
+        {
+          "id": "conf-014",
+          "name": "Transportation Services",
+          "description": "Airport shuttle, local transportation coordination, or partnership with ride services.",
+          "importance": "low",
+          "importanceScore": 5,
+          "category": "location",
+          "icon": "🚐",
+          "reasoning": "Convenient but attendees typically arrange their own transport"
+        },
+        {
+          "id": "conf-015",
+          "name": "Fitness Center Access",
+          "description": "On-site gym or fitness facilities available to conference attendees and overnight guests.",
+          "importance": "low",
+          "importanceScore": 3,
+          "category": "amenities",
+          "icon": "🏋️",
+          "reasoning": "Standard hotel amenity but not event-specific"
+        }
+      ]
+    }
+  ],
+  "default": {
+    "categoryId": "full-service-hotel",
+    "categoryName": "Full-Service Hotel",
+    "criteria": [
+      {
+        "id": "gen-001",
+        "name": "Clean, Comfortable Rooms",
+        "description": "Well-maintained guest rooms with quality bedding, climate control, and basic amenities.",
+        "importance": "high",
+        "importanceScore": 10,
+        "category": "accommodations",
+        "icon": "🛏️",
+        "reasoning": "Fundamental expectation for any hotel"
+      },
+      {
+        "id": "gen-002",
+        "name": "Reliable WiFi",
+        "description": "Working wireless internet throughout the property.",
+        "importance": "high",
+        "importanceScore": 9,
+        "category": "technology",
+        "icon": "💻",
+        "reasoning": "Standard expectation in modern hotels"
+      },
+      {
+        "id": "gen-003",
+        "name": "On-Site Dining Options",
+        "description": "Restaurant or breakfast service available to guests.",
+        "importance": "medium",
+        "importanceScore": 7,
+        "category": "services",
+        "icon": "🍽️",
+        "reasoning": "Convenient but guests can dine elsewhere"
+      },
+      {
+        "id": "gen-004",
+        "name": "Front Desk Service",
+        "description": "24/7 or extended hours reception desk for check-in, questions, and assistance.",
+        "importance": "high",
+        "importanceScore": 8,
+        "category": "services",
+        "icon": "🛎️",
+        "reasoning": "Essential for guest service and problem resolution"
+      },
+      {
+        "id": "gen-005",
+        "name": "Parking Availability",
+        "description": "On-site or nearby parking options for guests.",
+        "importance": "medium",
+        "importanceScore": 6,
+        "category": "facilities",
+        "icon": "🅿️",
+        "reasoning": "Important in some locations, less so in urban areas"
+      }
+    ]
+  }
+}
