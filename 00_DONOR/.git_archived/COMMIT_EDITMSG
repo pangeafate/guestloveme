@@ -1,7 +1,0 @@
-Fix cross icon to always be white when menu is open
-
-Ensure X icon remains white regardless of scroll position, while burger icon continues to adapt color based on background (white on video, charcoal on white content).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-Co-Authored-By: Claude <noreply@anthropic.com>

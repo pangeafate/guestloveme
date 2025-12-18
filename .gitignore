@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Donor codebase (kept locally, excluded from repository)
+00_DONOR/
