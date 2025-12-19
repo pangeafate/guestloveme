@@ -16,6 +16,7 @@ export { AssessmentCard } from './AssessmentCard';
 export { AssessmentIcon } from './AssessmentIcon';
 export { AssessmentDetailModal } from './AssessmentDetailModal';
 export { EvaluationGrid } from './EvaluationGrid';
+export { EvaluationTable } from './EvaluationTable';
 
 // Performance summary
 export { PerformanceSummaryCard } from './PerformanceSummaryCard';

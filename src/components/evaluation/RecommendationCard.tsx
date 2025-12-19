@@ -175,7 +175,7 @@ export const RecommendationCard: React.FC<RecommendationCardProps> = ({
       <div className="flex items-start gap-3 mt-2">
         <div className="flex-shrink-0 mt-1">{variantStyles.icon}</div>
         <div className="flex-1 min-w-0">
-          <h3 className="text-lg md:text-xl font-heading font-bold text-black break-words">
+          <h3 className="text-lg md:text-xl font-heading font-black text-black break-words">
             {recommendation.title}
           </h3>
         </div>
@@ -183,8 +183,8 @@ export const RecommendationCard: React.FC<RecommendationCardProps> = ({
 
       {/* Action Description */}
       <div className="flex items-start gap-2">
-        <Target className="w-4 h-4 text-gray-600 flex-shrink-0 mt-1" />
-        <p className="text-base text-gray-700 leading-relaxed flex-1">
+        <Target className="w-4 h-4 text-black flex-shrink-0 mt-1" />
+        <p className="text-base text-black leading-relaxed flex-1">
           {recommendation.action}
         </p>
       </div>
@@ -198,7 +198,7 @@ export const RecommendationCard: React.FC<RecommendationCardProps> = ({
             'px-3 py-1',
             'rounded-base',
             'border-2',
-            'text-xs font-base font-bold uppercase',
+            'text-xs font-bold uppercase',
             impactStyles.bg,
             impactStyles.border,
             impactStyles.text
@@ -216,7 +216,7 @@ export const RecommendationCard: React.FC<RecommendationCardProps> = ({
             'px-3 py-1',
             'rounded-base',
             'border-2',
-            'text-xs font-base font-bold uppercase',
+            'text-xs font-bold uppercase',
             effortStyles.bg,
             effortStyles.border,
             effortStyles.text
@@ -229,10 +229,10 @@ export const RecommendationCard: React.FC<RecommendationCardProps> = ({
       </div>
 
       {/* Timeline */}
-      <div className="flex items-center gap-2 text-sm text-gray-600">
+      <div className="flex items-center gap-2 text-sm text-black">
         <Calendar className="w-4 h-4" />
-        <span className="font-base">
-          Timeline: <span className="font-semibold text-black">{recommendation.timeline}</span>
+        <span className="font-medium">
+          Timeline: <span className="font-bold text-black">{recommendation.timeline}</span>
         </span>
       </div>
 

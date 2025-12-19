@@ -65,34 +65,34 @@ const getIcon = (level: AssessmentLevel) => {
 };
 
 /**
- * Get color classes for assessment level
+ * Get color classes for assessment level - Neobrutalism version
  */
 const getColorClasses = (level: AssessmentLevel) => {
   switch (level) {
     case 'great':
-      return 'text-green-600';
+      return 'text-yellow-900';
     case 'ok':
-      return 'text-yellow-600';
+      return 'text-green-900';
     case 'needs_improvement':
-      return 'text-orange-600';
+      return 'text-orange-900';
     case 'no_evidence':
-      return 'text-gray-500';
+      return 'text-gray-700';
   }
 };
 
 /**
- * Get background color classes for assessment level
+ * Get background color classes for assessment level - Neobrutalism version
  */
 const getBackgroundClasses = (level: AssessmentLevel) => {
   switch (level) {
     case 'great':
-      return 'bg-green-100';
+      return 'bg-yellow-400';
     case 'ok':
-      return 'bg-yellow-100';
+      return 'bg-green-400';
     case 'needs_improvement':
-      return 'bg-orange-100';
+      return 'bg-orange-400';
     case 'no_evidence':
-      return 'bg-gray-100';
+      return 'bg-gray-300';
   }
 };
 
@@ -157,7 +157,7 @@ export const AssessmentIcon: React.FC<AssessmentIconProps> = ({
     return (
       <div
         className={cn(
-          'inline-flex items-center justify-center rounded-full border-2 border-black',
+          'inline-flex items-center justify-center rounded-full border-3 border-black shadow-[2px_2px_0px_black]',
           backgroundClasses,
           paddingClasses,
           className

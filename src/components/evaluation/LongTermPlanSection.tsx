@@ -59,7 +59,7 @@ const LongTermRecommendationItem: React.FC<{
         <div className="ml-2 md:ml-4">
           <button
             onClick={() => setIsReasoningExpanded(!isReasoningExpanded)}
-            className="flex items-center gap-2 text-sm text-blue-600 hover:text-blue-800 font-base font-semibold transition-colors"
+            className="flex items-center gap-2 text-sm text-blue-600 hover:text-blue-800 font-bold transition-colors"
             aria-expanded={isReasoningExpanded}
             aria-controls={`reasoning-${index}`}
           >
@@ -70,9 +70,9 @@ const LongTermRecommendationItem: React.FC<{
           {isReasoningExpanded && (
             <div
               id={`reasoning-${index}`}
-              className="mt-2 p-4 bg-blue-50 border-2 border-blue-300 rounded-base text-sm text-gray-700 leading-relaxed"
+              className="mt-2 p-4 bg-blue-50 border-3 border-blue-300 rounded-base text-sm text-black leading-relaxed"
             >
-              <p className="font-base">{recommendation.reasoning}</p>
+              <p className="font-normal">{recommendation.reasoning}</p>
             </div>
           )}
         </div>
@@ -103,11 +103,11 @@ export const LongTermPlanSection: React.FC<LongTermPlanSectionProps> = ({
         <div>
           <h2
             id="long-term-plan-heading"
-            className="text-2xl md:text-3xl font-heading font-bold text-black"
+            className="text-2xl md:text-3xl font-heading font-black text-black"
           >
             Long-Term Improvements
           </h2>
-          <p className="text-sm md:text-base text-gray-700 mt-0.5">
+          <p className="text-sm md:text-base text-black mt-0.5">
             Strategic investments that will strengthen your market position over time
           </p>
         </div>
@@ -126,9 +126,9 @@ export const LongTermPlanSection: React.FC<LongTermPlanSectionProps> = ({
 
       {/* Summary Note */}
       {recommendations.length > 0 && (
-        <div className="bg-blue-50 border-2 border-blue-400 rounded-base p-4 text-sm text-gray-700">
+        <div className="bg-blue-50 border-3 border-blue-400 rounded-base p-4 text-sm text-black">
           <p>
-            <strong className="text-black">Planning Tip:</strong> Long-term improvements require more
+            <strong className="text-black font-black">Planning Tip:</strong> Long-term improvements require more
             resources but deliver sustainable competitive advantages. Consider budgeting and scheduling
             these strategically.
           </p>

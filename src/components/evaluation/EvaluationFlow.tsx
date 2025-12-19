@@ -30,7 +30,7 @@ import { Category } from '@/types/category.types';
 import { Criterion } from '@/types/criteria.types';
 import { EvaluationResult } from '@/types/evaluation.types';
 import { EvaluationLoadingAnimation } from './EvaluationLoadingAnimation';
-import { AssessmentCard } from './AssessmentCard';
+import { EvaluationTable } from './EvaluationTable';
 import { QuickWinsSection } from './QuickWinsSection';
 import { LongTermPlanSection } from './LongTermPlanSection';
 import { Button } from '@/components/shared/Button';
@@ -202,10 +202,10 @@ export const EvaluationFlow: React.FC<EvaluationFlowProps> = ({
           <div className="max-w-md w-full text-center">
             <div className="bg-red-50 border-3 border-red-600 rounded-base p-8 shadow-[4px_4px_0px_rgba(220,38,38,1)]">
               <AlertCircle className="w-16 h-16 text-red-600 mx-auto mb-4" />
-              <h2 className="text-2xl font-heading font-bold text-black mb-3">
+              <h2 className="text-2xl font-heading font-black text-black mb-3">
                 Evaluation Error
               </h2>
-              <p className="text-base text-gray-700 mb-6">
+              <p className="text-base text-black mb-6">
                 {error || 'Unable to complete evaluation. Please try again.'}
               </p>
               <Button variant="primary" size="medium" onClick={handleRetry}>
@@ -226,10 +226,10 @@ export const EvaluationFlow: React.FC<EvaluationFlowProps> = ({
           <div className="max-w-7xl mx-auto space-y-12">
             {/* Header Section */}
             <div className="text-center space-y-4">
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-black">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-heading font-black text-black">
                 Evaluation Results
               </h1>
-              <p className="text-base md:text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
+              <p className="text-base md:text-lg text-black max-w-3xl mx-auto leading-relaxed">
                 We evaluated <strong>{hotel.fullName}</strong> against{' '}
                 <strong>{criteria.length} criteria</strong> for the{' '}
                 <strong>{category.name}</strong> category.
@@ -239,65 +239,57 @@ export const EvaluationFlow: React.FC<EvaluationFlowProps> = ({
             {/* Performance Summary Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
               {/* Overall Score */}
-              <div className="text-center p-6 border-3 border-black rounded-base bg-accent-yellow shadow-[4px_4px_0px_rgba(0,0,0,1)]">
-                <div className="text-4xl font-heading font-bold text-black">
+              <div className="text-center p-6 border-4 border-black rounded-sm bg-yellow-400 shadow-[6px_6px_0px_black]">
+                <div className="text-4xl font-heading font-black text-black">
                   {evaluation.overallScore}
                 </div>
-                <div className="text-sm font-base font-semibold text-gray-700 mt-1">
+                <div className="text-sm font-base font-bold text-black mt-1">
                   Overall Score
                 </div>
               </div>
 
               {/* Great Count */}
-              <div className="text-center p-6 border-3 border-black rounded-base bg-green-50 shadow-[4px_4px_0px_rgba(0,0,0,1)]">
-                <div className="text-4xl font-heading font-bold text-green-600">
+              <div className="text-center p-6 border-4 border-black rounded-sm bg-yellow-400 shadow-[6px_6px_0px_black]">
+                <div className="text-4xl font-heading font-black text-yellow-900">
                   {evaluation.distribution.great}
                 </div>
-                <div className="text-sm font-base font-semibold text-gray-700 mt-1">
+                <div className="text-sm font-base font-bold text-black mt-1">
                   Great
                 </div>
               </div>
 
               {/* OK Count */}
-              <div className="text-center p-6 border-3 border-black rounded-base bg-yellow-50 shadow-[4px_4px_0px_rgba(0,0,0,1)]">
-                <div className="text-4xl font-heading font-bold text-yellow-600">
+              <div className="text-center p-6 border-4 border-black rounded-sm bg-green-400 shadow-[6px_6px_0px_black]">
+                <div className="text-4xl font-heading font-black text-green-900">
                   {evaluation.distribution.ok}
                 </div>
-                <div className="text-sm font-base font-semibold text-gray-700 mt-1">
+                <div className="text-sm font-base font-bold text-black mt-1">
                   OK
                 </div>
               </div>
 
               {/* Needs Improvement Count */}
-              <div className="text-center p-6 border-3 border-black rounded-base bg-orange-50 shadow-[4px_4px_0px_rgba(0,0,0,1)]">
-                <div className="text-4xl font-heading font-bold text-orange-600">
+              <div className="text-center p-6 border-4 border-black rounded-sm bg-orange-400 shadow-[6px_6px_0px_black]">
+                <div className="text-4xl font-heading font-black text-orange-900">
                   {evaluation.distribution.needs_improvement}
                 </div>
-                <div className="text-sm font-base font-semibold text-gray-700 mt-1">
+                <div className="text-sm font-base font-bold text-black mt-1">
                   Needs Work
                 </div>
               </div>
             </div>
 
-            {/* Evaluation Grid */}
+            {/* Evaluation Table */}
             <div className="space-y-6">
-              <h2 className="text-2xl md:text-3xl font-heading font-bold text-black text-center">
+              <h2 className="text-2xl md:text-3xl font-heading font-black text-black text-center">
                 Detailed Assessments
               </h2>
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6">
-                {evaluation.assessments.map((assessment) => {
-                  const criterion = criteria.find((c) => c.id === assessment.criterionId);
-                  if (!criterion) return null;
-
-                  return (
-                    <AssessmentCard
-                      key={assessment.criterionId}
-                      assessment={assessment}
-                      criterion={criterion}
-                    />
-                  );
-                })}
-              </div>
+              <EvaluationTable
+                hotel={hotel}
+                category={category}
+                assessments={evaluation.assessments}
+                criteria={criteria}
+              />
             </div>
 
             {/* Quick Wins Section */}
@@ -324,7 +316,7 @@ export const EvaluationFlow: React.FC<EvaluationFlowProps> = ({
             </div>
 
             {/* Footer Note */}
-            <div className="text-center text-sm text-gray-600 pt-4">
+            <div className="text-center text-sm text-black pt-4">
               Evaluation completed on {new Date(evaluation.metadata?.evaluatedAt || Date.now()).toLocaleDateString()}
             </div>
           </div>

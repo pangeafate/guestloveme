@@ -88,11 +88,11 @@ export const QuickWinsSection: React.FC<QuickWinsSectionProps> = ({
         <div>
           <h2
             id="quick-wins-heading"
-            className="text-2xl md:text-3xl font-heading font-bold text-black"
+            className="text-2xl md:text-3xl font-heading font-black text-black"
           >
             Quick Wins
           </h2>
-          <p className="text-sm md:text-base text-gray-700 mt-0.5">
+          <p className="text-sm md:text-base text-black mt-0.5">
             Low effort, high impact improvements you can implement right away
           </p>
         </div>
@@ -111,9 +111,9 @@ export const QuickWinsSection: React.FC<QuickWinsSectionProps> = ({
 
       {/* Summary Note */}
       {sortedRecommendations.length > 0 && (
-        <div className="bg-yellow-50 border-2 border-yellow-400 rounded-base p-4 text-sm text-gray-700">
+        <div className="bg-yellow-50 border-3 border-yellow-400 rounded-base p-4 text-sm text-black">
           <p>
-            <strong className="text-black">Pro Tip:</strong> Start with high-impact items first to see
+            <strong className="text-black font-black">Pro Tip:</strong> Start with high-impact items first to see
             immediate improvements in your online presence.
           </p>
         </div>

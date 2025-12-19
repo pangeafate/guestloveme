@@ -134,7 +134,7 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
               aria-labelledby="modal-title"
             >
               {/* Header */}
-              <div className="flex-shrink-0 p-4 md:p-6 border-b-2 border-black bg-gray-50">
+              <div className="flex-shrink-0 p-4 md:p-6 border-b-4 border-black bg-gray-50">
                 <div className="flex items-start justify-between gap-4">
                   {/* Title and Icon */}
                   <div className="flex items-start gap-4 flex-1 min-w-0">
@@ -146,13 +146,13 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
                     <div className="flex-1 min-w-0">
                       <h2
                         id="modal-title"
-                        className="text-xl md:text-2xl font-heading font-bold text-black mb-1"
+                        className="text-xl md:text-2xl font-heading font-black text-black mb-1"
                       >
                         {criterion.name}
                       </h2>
-                      <div className="flex items-center gap-2 text-sm text-gray-600">
-                        <span>Score:</span>
-                        <span className="font-bold text-black">
+                      <div className="flex items-center gap-2 text-sm text-black">
+                        <span className="font-bold">Score:</span>
+                        <span className="font-black text-black">
                           {displayScore > 4 ? `${displayScore}/100` : `${displayScore}/4`}
                         </span>
                       </div>
@@ -175,10 +175,10 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
                 {/* Criterion Description */}
                 {criterion.description && (
                   <div className="mb-6">
-                    <h3 className="text-sm font-heading font-bold text-black mb-2">
+                    <h3 className="text-sm font-heading font-black text-black mb-2">
                       Criterion Description
                     </h3>
-                    <p className="text-base text-gray-700 leading-relaxed">
+                    <p className="text-base text-black leading-relaxed">
                       {criterion.description}
                     </p>
                   </div>
@@ -186,20 +186,20 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
 
                 {/* Summary */}
                 <div className="mb-6">
-                  <h3 className="text-sm font-heading font-bold text-black mb-2">
+                  <h3 className="text-sm font-heading font-black text-black mb-2">
                     Assessment Summary
                   </h3>
-                  <p className="text-base text-gray-700 leading-relaxed">
+                  <p className="text-base text-black leading-relaxed">
                     {assessment.summary}
                   </p>
                 </div>
 
                 {/* Synthesis */}
-                <div className="mb-6 p-4 bg-accent-yellow/20 border-2 border-black rounded-base">
-                  <h3 className="text-sm font-heading font-bold text-black mb-2">
+                <div className="mb-6 p-4 bg-accent-yellow/20 border-3 border-black rounded-base">
+                  <h3 className="text-sm font-heading font-black text-black mb-2">
                     Detailed Analysis
                   </h3>
-                  <p className="text-base text-gray-700 leading-relaxed">
+                  <p className="text-base text-black leading-relaxed">
                     {assessment.synthesis}
                   </p>
                 </div>
@@ -207,7 +207,7 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
                 {/* Evidence Sources */}
                 {assessment.evidence.length > 0 && (
                   <div>
-                    <h3 className="text-lg font-heading font-bold text-black mb-4">
+                    <h3 className="text-lg font-heading font-black text-black mb-4">
                       Evidence Sources ({assessment.evidence.length})
                     </h3>
                     <div className="space-y-4">
@@ -222,13 +222,13 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
                           {/* Source Header */}
                           <div className="flex items-start justify-between gap-3 mb-3">
                             <div className="flex-1">
-                              <h4 className="text-base font-heading font-bold text-black mb-1">
+                              <h4 className="text-base font-heading font-black text-black mb-1">
                                 {evidence.source}
                               </h4>
                               {evidence.date && (
-                                <div className="flex items-center gap-1 text-xs text-gray-600">
+                                <div className="flex items-center gap-1 text-xs text-black">
                                   <Calendar className="w-3 h-3" />
-                                  <span>{evidence.date}</span>
+                                  <span className="font-medium">{evidence.date}</span>
                                 </div>
                               )}
                             </div>
@@ -237,7 +237,7 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
                                 href={evidence.url}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center gap-1 px-3 py-1 bg-accent-blue border-2 border-black rounded-base text-sm font-semibold hover:bg-accent-blue/80 transition-colors"
+                                className="flex items-center gap-1 px-3 py-1 bg-accent-blue border-2 border-black rounded-base text-sm font-bold hover:bg-accent-blue/80 transition-colors"
                                 aria-label={`Open ${evidence.source} in new tab`}
                               >
                                 <span className="hidden sm:inline">Visit</span>
@@ -247,15 +247,15 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
                           </div>
 
                           {/* Excerpt */}
-                          <div className="mb-3 pl-4 border-l-4 border-gray-300">
-                            <p className="text-sm text-gray-700 italic">
+                          <div className="mb-3 pl-4 border-l-4 border-black">
+                            <p className="text-sm text-black italic">
                               "{evidence.excerpt}"
                             </p>
                           </div>
 
                           {/* Relevance Score */}
                           <div className="flex items-center gap-3">
-                            <span className="text-xs text-gray-600 font-semibold">
+                            <span className="text-xs text-black font-bold">
                               Relevance:
                             </span>
                             <div className="flex-1 h-2 bg-gray-200 border-2 border-black rounded-full overflow-hidden">
@@ -266,7 +266,7 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
                                 className="h-full bg-accent-blue"
                               />
                             </div>
-                            <span className="text-xs font-bold text-black">
+                            <span className="text-xs font-black text-black">
                               {Math.round(evidence.relevance * 100)}%
                             </span>
                           </div>
@@ -285,10 +285,10 @@ export const AssessmentDetailModal: React.FC<AssessmentDetailModalProps> = ({
               </div>
 
               {/* Footer */}
-              <div className="flex-shrink-0 p-4 md:p-6 border-t-2 border-black bg-gray-50">
+              <div className="flex-shrink-0 p-4 md:p-6 border-t-4 border-black bg-gray-50">
                 <button
                   onClick={onClose}
-                  className="w-full py-3 px-6 bg-black text-white border-2 border-black rounded-base font-base font-semibold hover:bg-gray-800 transition-colors"
+                  className="w-full py-3 px-6 bg-black text-white border-2 border-black rounded-base font-bold hover:bg-gray-800 transition-colors"
                 >
                   Close
                 </button>

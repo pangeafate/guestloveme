@@ -9,7 +9,7 @@
  * Design Specifications:
  * - Border: 2px solid black (4px for emphasis)
  * - Background: White
- * - Shadow: 8px offset hard shadow
+ * - Shadow: 6px offset hard shadow
  * - Padding: 24px (6 in Tailwind)
  * - Border radius: 6px (rounded-base)
  *
@@ -58,7 +58,7 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
         emphasis ? 'border-4' : 'border-2',
         'border-black',
         'rounded-base', // 6px
-        'shadow-shadow', // 8px offset shadow
+        'shadow-[6px_6px_0px_black]', // 6px offset shadow
         'gap-4',
         className
       )}

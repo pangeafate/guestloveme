@@ -85,20 +85,21 @@ const DistributionBar: React.FC<DistributionBarProps> = ({
     <div className="flex items-center justify-between">
       <div className="flex items-center gap-2">
         {icon}
-        <span className="text-sm font-base font-semibold text-black">{label}</span>
+        <span className="text-sm font-bold text-black">{label}</span>
       </div>
-      <span className="text-sm font-base font-bold text-black">
+      <span className="text-sm font-black text-black">
         {count} ({percentage}%)
       </span>
     </div>
 
     {/* Progress bar */}
-    <div className="w-full h-3 bg-gray-200 border-2 border-black rounded-base overflow-hidden">
+    <div className="w-full h-4 bg-gray-200 border-3 border-black rounded-none overflow-hidden">
       <motion.div
         initial={{ width: 0 }}
         animate={{ width: `${percentage}%` }}
         transition={{ duration: 0.8, ease: 'easeOut', delay: 0.2 }}
-        className={cn('h-full', color)}
+        className={cn('h-full border-r-3 border-black', color)}
+        style={{ borderRight: percentage < 100 ? '3px solid black' : 'none' }}
       />
     </div>
   </div>
@@ -127,10 +128,10 @@ export const PerformanceSummaryCard: React.FC<PerformanceSummaryCardProps> = ({
     <Card emphasis className={cn('', className)}>
       <CardHeader>
         <div className="flex items-start justify-between gap-4">
-          <CardTitle className="text-2xl md:text-3xl">Performance Summary</CardTitle>
-          <div className={cn('flex items-center gap-2', trend.color)}>
-            <TrendIcon className="w-6 h-6" />
-            <span className="text-sm font-semibold">{trend.label}</span>
+          <CardTitle className="text-2xl md:text-3xl font-black">Performance Summary</CardTitle>
+          <div className={cn('flex items-center gap-2 px-3 py-1 border-3 border-black rounded-sm', trend.color === 'text-green-600' ? 'bg-green-400' : trend.color === 'text-yellow-600' ? 'bg-yellow-400' : 'bg-orange-400')}>
+            <TrendIcon className="w-5 h-5 text-black" />
+            <span className="text-sm font-bold text-black">{trend.label}</span>
           </div>
         </div>
       </CardHeader>
@@ -141,23 +142,23 @@ export const PerformanceSummaryCard: React.FC<PerformanceSummaryCardProps> = ({
           initial={{ scale: 0.9, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: 0.4 }}
-          className="mb-6 p-6 bg-accent-yellow border-3 border-black rounded-base text-center"
+          className="mb-6 p-6 bg-yellow-400 border-4 border-black rounded-sm shadow-[6px_6px_0px_black] text-center"
         >
-          <p className="text-sm font-base font-semibold text-gray-700 mb-2">
+          <p className="text-sm font-bold text-black mb-2">
             Overall Score
           </p>
-          <p className="text-5xl md:text-6xl font-heading font-bold text-black">
+          <p className="text-5xl md:text-6xl font-heading font-black text-black">
             {overallScore}
-            <span className="text-2xl md:text-3xl text-gray-600">/100</span>
+            <span className="text-2xl md:text-3xl text-black font-black">/100</span>
           </p>
-          <p className="text-sm text-gray-600 mt-2">
+          <p className="text-sm text-black font-bold mt-2">
             Based on {totalCriteria} criteria
           </p>
         </motion.div>
 
         {/* Distribution Breakdown */}
         <div className="space-y-4">
-          <h3 className="text-lg font-heading font-bold text-black mb-4">
+          <h3 className="text-lg font-heading font-black text-black mb-4">
             Distribution Breakdown
           </h3>
 
@@ -166,7 +167,7 @@ export const PerformanceSummaryCard: React.FC<PerformanceSummaryCardProps> = ({
             label="Great"
             count={distribution.great}
             percentage={percentages.great}
-            color="bg-green-600"
+            color="bg-yellow-400"
             icon={<AssessmentIcon level="great" size="small" />}
           />
 
@@ -175,7 +176,7 @@ export const PerformanceSummaryCard: React.FC<PerformanceSummaryCardProps> = ({
             label="OK"
             count={distribution.ok}
             percentage={percentages.ok}
-            color="bg-yellow-600"
+            color="bg-green-400"
             icon={<AssessmentIcon level="ok" size="small" />}
           />
 
@@ -184,7 +185,7 @@ export const PerformanceSummaryCard: React.FC<PerformanceSummaryCardProps> = ({
             label="Needs Improvement"
             count={distribution.needs_improvement}
             percentage={percentages.needs_improvement}
-            color="bg-orange-600"
+            color="bg-orange-400"
             icon={<AssessmentIcon level="needs_improvement" size="small" />}
           />
 
@@ -193,17 +194,17 @@ export const PerformanceSummaryCard: React.FC<PerformanceSummaryCardProps> = ({
             label="No Evidence"
             count={distribution.no_evidence}
             percentage={percentages.no_evidence}
-            color="bg-gray-500"
+            color="bg-gray-300"
             icon={<AssessmentIcon level="no_evidence" size="small" />}
           />
         </div>
 
         {/* Additional Stats (if available) */}
         {metadata?.averageConfidence && (
-          <div className="mt-6 pt-6 border-t-2 border-black">
+          <div className="mt-6 pt-6 border-t-4 border-black">
             <div className="flex items-center justify-between text-sm">
-              <span className="text-gray-700">Average Confidence</span>
-              <span className="font-bold text-black">
+              <span className="text-black font-bold">Average Confidence</span>
+              <span className="font-black text-black">
                 {Math.round(metadata.averageConfidence * 100)}%
               </span>
             </div>
