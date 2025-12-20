@@ -28,11 +28,12 @@ import { AlertCircle, RotateCcw } from 'lucide-react';
 import { Hotel } from '@/types/hotel.types';
 import { Category } from '@/types/category.types';
 import { Criterion } from '@/types/criteria.types';
-import { EvaluationResult } from '@/types/evaluation.types';
+import { EvaluationResult, Assessment } from '@/types/evaluation.types';
 import { EvaluationLoadingAnimation } from './EvaluationLoadingAnimation';
 import { EvaluationTable } from './EvaluationTable';
 import { QuickWinsSection } from './QuickWinsSection';
 import { LongTermPlanSection } from './LongTermPlanSection';
+import { AssessmentDetailModal } from './AssessmentDetailModal';
 import { Button } from '@/components/shared/Button';
 
 interface EvaluationFlowProps {
@@ -69,6 +70,10 @@ export const EvaluationFlow: React.FC<EvaluationFlowProps> = ({
     initialEvaluation || null
   );
   const [error, setError] = React.useState<string | null>(null);
+
+  // Modal state for viewing assessment details
+  const [selectedAssessment, setSelectedAssessment] = React.useState<Assessment | null>(null);
+  const [selectedCriterion, setSelectedCriterion] = React.useState<Criterion | null>(null);
 
   // Auto-start evaluation on mount
   React.useEffect(() => {
@@ -186,6 +191,20 @@ export const EvaluationFlow: React.FC<EvaluationFlowProps> = ({
     onComplete();
   };
 
+  const handleViewDetails = (assessment: Assessment) => {
+    // Find the criterion for this assessment
+    const criterion = criteria.find((c) => c.id === assessment.criterionId);
+    if (criterion) {
+      setSelectedAssessment(assessment);
+      setSelectedCriterion(criterion);
+    }
+  };
+
+  const handleCloseModal = () => {
+    setSelectedAssessment(null);
+    setSelectedCriterion(null);
+  };
+
   // Render based on state
   switch (flowState) {
     case 'loading':
@@ -289,6 +308,7 @@ export const EvaluationFlow: React.FC<EvaluationFlowProps> = ({
                 category={category}
                 assessments={evaluation.assessments}
                 criteria={criteria}
+                onViewDetails={handleViewDetails}
               />
             </div>
 
@@ -319,6 +339,14 @@ export const EvaluationFlow: React.FC<EvaluationFlowProps> = ({
             <div className="text-center text-sm text-black pt-4">
               Evaluation completed on {new Date(evaluation.metadata?.evaluatedAt || Date.now()).toLocaleDateString()}
             </div>
+
+            {/* Assessment Detail Modal */}
+            <AssessmentDetailModal
+              isOpen={!!selectedAssessment}
+              onClose={handleCloseModal}
+              assessment={selectedAssessment}
+              criterion={selectedCriterion}
+            />
           </div>
         </div>
       );
